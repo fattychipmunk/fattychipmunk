@@ -1,9 +1,12 @@
-# Fatty Chipmunk
+#  Fatty Chipmunk!
 
-Exploring infrastructure, networking, cybersecurity, and automation
-through hands-on homelab projects and technical writing.
+Exploring infrastructure, networking, cybersecurity, and automation through hands-on homelab projects and technical writing.
 
-## 📝 Latest Posts
+## 🛠️ Technical Interests
+
+UniFi · Proxmox · Windows · Linux · Networking · Docker · Self-Hosting · Automation · Cybersecurity
+
+## 📝 Recent Posts
 
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
