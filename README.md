@@ -1,4 +1,4 @@
-#  Fatty Chipmunk!
+# Fatty Chipmunk
 
 Exploring infrastructure, networking, cybersecurity, and automation through hands-on homelab projects and technical writing.
 
