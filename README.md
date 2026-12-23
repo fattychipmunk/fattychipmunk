@@ -8,8 +8,7 @@ UniFi · Proxmox · Windows · Linux · Networking · Docker · Self-Hosting · 
 
 ## 📝 Recent Posts
 
-<!-- BLOG-POST-LIST:START -->- https://jcr7.net/posts/self-host-dns/$ | 28 Nov 2026
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->- [Self-Hosted DNS](https://jcr7.net/posts/self-host-dns/)<!-- BLOG-POST-LIST:END -->
 
 ---
 
